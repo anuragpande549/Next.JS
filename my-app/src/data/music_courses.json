@@ -1,0 +1,84 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "title": "Guitar Fundamentals",
+      "slug": "guitar-fundamentals",
+      "description": "Learn the basics of playing guitar with our comprehensive beginner's course.",
+      "price": 99.99,
+      "instructor": "John Doe",
+      "isFeatured": true,
+      "image": "/courses/guitar.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Advanced Piano Techniques",
+      "slug": "advanced-piano",
+      "description": "Master complex piano techniques and music theory for intermediate to advanced players.",
+      "price": 129.99,
+      "instructor": "Sarah Johnson",
+      "isFeatured": true,
+      "image": "/courses/piano.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Singing for Beginners",
+      "slug": "singing-beginners",
+      "description": "Discover your voice and learn proper singing techniques from a professional vocal coach.",
+      "price": 79.99,
+      "instructor": "Michael Chen",
+      "isFeatured": false,
+      "image": "/courses/singing.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Music Production 101",
+      "slug": "music-production",
+      "description": "Learn how to produce professional quality music using digital audio workstations.",
+      "price": 149.99,
+      "instructor": "David Wilson",
+      "isFeatured": true,
+      "image": "/courses/production.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Drumming Basics",
+      "slug": "drumming-basics",
+      "description": "Essential drumming techniques and rhythms for beginners.",
+      "price": 89.99,
+      "instructor": "Lisa Rodriguez",
+      "isFeatured": false,
+      "image": "/courses/drums.jpg"
+    },
+    {
+      "id": 6,
+      "title": "Songwriting Masterclass",
+      "slug": "songwriting-masterclass",
+      "description": "Learn the art of songwriting from professional songwriters with decades of experience.",
+      "price": 199.99,
+      "instructor": "Emma Thompson",
+      "isFeatured": true,
+      "image": "/courses/songwriting.jpg"
+    },
+    {
+      "id": 7,
+      "title": "Violin for Beginners",
+      "slug": "violin-beginners",
+      "description": "Start your violin journey with proper posture, bowing techniques, and simple songs.",
+      "price": 109.99,
+      "instructor": "Robert Kim",
+      "isFeatured": false,
+      "image": "/courses/violin.jpg"
+    },
+    {
+      "id": 8,
+      "title": "Electronic Music Creation",
+      "slug": "electronic-music",
+      "description": "Create electronic music using synthesizers, drum machines, and modern production techniques.",
+      "price": 159.99,
+      "instructor": "Alex Turner",
+      "isFeatured": true,
+      "image": "/courses/electronic.jpg"
+    }
+  ]
+}
